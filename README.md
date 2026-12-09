@@ -1,49 +1,12 @@
-<img width="1917" height="1143" alt="1Zade" />
-<img width="1886" height="1077" alt="2Zade" />
-<img width="1917" height="1140" alt="3Zade" />
-<img width="1905" height="1130" alt="14Zade" />
-<img width="1906" height="1135" alt="5Zade" />
-<img width="1897" height="1130" alt="6Zade" />
-<img width="1882" height="1096" alt="7Zade" />
-<img width="1916" height="1141" alt="8Zade" />
-<img width="1862" height="1085" alt="9Zade" />
-<img width="1876" height="1096" alt="10Zade" />
-<img width="1906" height="1138" alt="11Zade" />
-<img width="1898" height="1125" alt="12Zade" />
-<img width="1916" height="1141" alt="13Zade" />
-<img width="1905" height="1130" alt="14Zade" />
-<img width="1905" height="1130" alt="14Zade" />
-<img width="1886" height="1077" alt="2Zade" />
-<img width="1917" height="1140" alt="3Zade" />
-<img width="1906" height="1135" alt="5Zade" />
-<img width="1897" height="1130" alt="6Zade" />
-<img width="1882" height="1096" alt="7Zade" />
-<img width="1916" height="1141" alt="8Zade" />
-<img width="1862" height="1085" alt="9Zade" />
-<img width="1876" height="1096" alt="10Zade" />
-<img width="1906" height="1138" alt="11Zade" />
-<img width="1916" height="1141" alt="13Zade" />
-<img width="1905" height="1130" alt="14Zade" />
-<img width="1905" height="1130" alt="14Zade" />
-<img width="1886" height="1077" alt="2Zade" />
-<img width="1917" height="1140" alt="3Zade" />
-<img width="1906" height="1135" alt="5Zade" />
-<img width="1897" height="1130" alt="6Zade" />
-<img width="1882" height="1096" alt="7Zade" />
-<img width="1916" height="1141" alt="8Zade" />
-<img width="1862" height="1085" alt="9Zade" />
-<img width="1876" height="1096" alt="10Zade" />
-<img width="1906" height="1138" alt="11Zade" />
-<img width="1906" height="1138" alt="11Zade" />
-<img width="1898" height="1125" alt="12Zade" />
-<img width="1916" height="1141" alt="13Zade" />
-<img width="1905" height="1130" alt="14Zade" />
-<img width="1905" height="1130" alt="14Zade" />
-<img width="1886" height="1077" alt="2Zade" />
-<img width="1917" height="1140" alt="3Zade" />
-<img width="1906" height="1135" alt="5Zade" />
-<img width="1897" height="1130" alt="6Zade" />
-<img width="1882" height="1096" alt="7Zade" />
-<img width="1916" height="1141" alt="8Zade" />
-<img width="1862" height="1085" alt="9Zade" />
-<img width="1876" height="1096" alt="10Zade" />
+<img width="802" height="467" alt="image" src="https://github.com/user-attachments/assets/c904d718-7837-4ea2-aad1-c0083345edcf" />
+<img width="652" height="495" alt="image" src="https://github.com/user-attachments/assets/6974052b-02f5-4888-80ce-279f1fda6429" />
+<img width="607" height="330" alt="image" src="https://github.com/user-attachments/assets/870424f8-fd3a-484e-8190-dcc6e864f996" />
+<img width="790" height="460" alt="image" src="https://github.com/user-attachments/assets/564388c9-0a59-48a6-8297-43aaedf421ce" />
+<img width="810" height="298" alt="image" src="https://github.com/user-attachments/assets/3111a2ae-c9b1-491a-bc42-c971aef0ffc9" />
+<img width="826" height="307" alt="image" src="https://github.com/user-attachments/assets/a7f0d73d-d9a3-4f49-bff5-5d177e1e6eec" />
+<img width="803" height="255" alt="image" src="https://github.com/user-attachments/assets/473859db-25b3-47b0-a972-ed9f8d925fe9" />
+<img width="815" height="278" alt="image" src="https://github.com/user-attachments/assets/e045a262-d95d-40b9-bb50-ee0c9ae24c54" />
+<img width="840" height="448" alt="image" src="https://github.com/user-attachments/assets/86f114c0-fea1-4f04-bc4d-8087b67c501f" />
+<img width="787" height="411" alt="image" src="https://github.com/user-attachments/assets/2051cd5d-a9a0-4f57-9149-4dd67da3b715" />
+<img width="725" height="448" alt="image" src="https://github.com/user-attachments/assets/4e4b3776-1cc4-412e-80a2-92b412e92bd3" />
+<img width="1053" height="847" alt="image" src="https://github.com/user-attachments/assets/fc5c4f3d-a090-4cf7-9dd3-0dc0db0d3ba8" />
